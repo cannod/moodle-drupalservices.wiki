@@ -1,7 +1,7 @@
 # Requirements
 
-Drupal 7.x
-Views
-Services
-Services Views
+* Drupal 7.x
+* Views
+* Services
+* Services Views
 
