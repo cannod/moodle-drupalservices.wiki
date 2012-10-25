@@ -19,7 +19,7 @@ Name: Moodle users
 Show Users sorted by Unsorted
 
 Configure the view
-We need to create a view that displays the following fields.
+We need to create a view that displays the following custom key values.
 
 * name
 * uid
@@ -31,6 +31,11 @@ We need to create a view that displays the following fields.
 * status
 
 Click on + Add display and select Services.
+Edit the default User: Name field and set Custom value key to "name" (without quotes). Apply.
+Add the other fields and set the Custom value key's to those listed above. In this example, firstname and lastname have been added to the user profile. You could also use Address Field module or Profile 2 etc.
+
+When completed you  
+
 
 
 
