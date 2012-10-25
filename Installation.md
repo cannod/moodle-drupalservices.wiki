@@ -76,6 +76,9 @@ This should show a list of all users with the fields we setup in the view.
 
 Try adding the filter to filter on uid.
 * http://localhost/drupalservice/drupalusers?uid=1
+
 This should return only one user. If you have more users, try with another uid.
 * http://localhost/drupalservice/drupalusers?uid=2
+
+Get this working before proceeding.
 
