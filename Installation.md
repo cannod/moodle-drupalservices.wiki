@@ -49,3 +49,7 @@ When completed you should have a preview that looks something like;
   )),
 ```
 The 1's in the values is OK. It's a bug in the preview I think. Don't worry it should work.
+
+Set the following Filters
+* User: Active (Yes)
+* User: The user ID (exposed) 
