@@ -19,19 +19,16 @@ Name: Moodle users
 Show Users sorted by Unsorted
 
 Configure the view
-We need to create a view that displays the following info.
+We need to create a view that displays the following fields.
 
-  0 => 
-  stdClass::__set_state(array(
-     'name' => 'admin',
-     'uid' => '1',
-     'firstname' => '1',
-     'lastname' => '1',
-     'city' => '1',
-     'country' => '1',
-     'email' => 'admin@noemail.com',
-     'status' => '1',
-  )),
+* name
+* uid
+* firstname
+* lastname
+* city
+* country
+* email
+* status
 
 Click on + Add display and select Services.
 
