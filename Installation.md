@@ -13,6 +13,11 @@
 * Enable Libraries module
 * Enable REST server module
 * Enable Services Views module
+* Enable Address field (optional)
+
+## Create user fields
+Moodle uses the fields firstname, lastname,city, country etc. In Drupal, these are not available out of the box so we need to create these fields. The method I used was to use the module Address field and this will be described below.
+* TODO
 
 ## Create the user views
 Add a new view with the following details
