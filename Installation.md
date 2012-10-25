@@ -29,7 +29,7 @@ We need to create a view that displays the following info.
      'lastname' => '1',
      'city' => '1',
      'country' => '1',
-     'email' => 'support@yogamandir.com.au',
+     'email' => 'admin@noemail.com',
      'status' => '1',
   )),
 
