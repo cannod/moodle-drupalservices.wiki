@@ -20,8 +20,7 @@ Show Users sorted by Unsorted
 
 Configure the view
 We need to create a view that displays the following info.
-
-`
+> 
   0 => 
   stdClass::__set_state(array(
      'name' => 'admin',
@@ -33,7 +32,7 @@ We need to create a view that displays the following info.
      'email' => 'support@yogamandir.com.au',
      'status' => '1',
   )),
-`
+
 Click on + Add display and select Services.
 
 
