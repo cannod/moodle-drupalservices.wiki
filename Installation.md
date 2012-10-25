@@ -7,10 +7,10 @@
 * Libraries
 
 ## Procedure
-Enable Views and dependencies.
-Enable Services
-Enable Libraries
-Enable REST server
+* Enable Views and dependencies.
+* Enable Services
+* Enable Libraries
+* Enable REST server
 
 
 
