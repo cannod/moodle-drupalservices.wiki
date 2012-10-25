@@ -5,6 +5,7 @@
 * Services
 * Services Views
 * Libraries
+* Address field (optional)
 
 ## Procedure
 * Enable Views module and dependencies.
