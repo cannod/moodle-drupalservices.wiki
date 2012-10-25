@@ -59,13 +59,13 @@ Set the Services: Path of the Services resource to something like /drupalusers
 
 ## Add endpoint
 Go to admin/structure/services and add new service.
-Machine-readable name of the endpoint: moodle
-Server: REST
-Path to endpoint: drupalservice
-Check Session authentication
+* Machine-readable name of the endpoint: moodle
+* Server: REST
+* Path to endpoint: drupalservice
+* Check Session authentication
 
 Click on Edit resources for the newly created service - moodle.
-Enable index for View: Moodle users
+* Enable index for View: Moodle users
 
 Test in browser...
 http://localhost/?q=drupalservice/drupalusers
