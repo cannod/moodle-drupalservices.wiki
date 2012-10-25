@@ -13,6 +13,9 @@
 * Enable REST server module
 * Enable Services Views module
 
+## Create the user views
+* Add a new view with the following details
+** test
 
 
 
