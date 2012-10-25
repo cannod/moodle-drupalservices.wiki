@@ -35,7 +35,7 @@ Edit the default User: Name field and set Custom value key to "name" (without qu
 Add the other fields and set the Custom value key's to those listed above. For the firstname, lastname, city and country fields, you could also use Address Field module. If not using these fields, do not add them (not tested as I use these fields).
 
 When completed you should have a preview that looks something like;
-
+```
   0 => 
   stdClass::__set_state(array(
      'name' => 'admin',
@@ -47,5 +47,5 @@ When completed you should have a preview that looks something like;
      'email' => 'admin@noemail.com',
      'status' => '1',
   )),
-
+```
 The 1's in the values is OK. It's a bug in the preview I think. Don't worry it should work.
