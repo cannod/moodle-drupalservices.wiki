@@ -20,7 +20,7 @@ Show Users sorted by Unsorted
 
 Configure the view
 We need to create a view that displays the following info.
-> 
+
   0 => 
   stdClass::__set_state(array(
      'name' => 'admin',
