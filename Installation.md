@@ -52,8 +52,10 @@ The 1's in the values is OK. It's a bug in the preview I think. Don't worry it s
 
 Set the following Filters
 * User: Active (Yes)
-* User: The user ID (exposed). This is "The raw numeric user ID".
+* User: The user ID (exposed). This is "**The raw numeric user ID**".
+**IMPORTANT**
 Edit the User: The user ID filter and check to Expose this filter to visitors, to allow them to change it.
+Also, in MORE, set Filter identifier to uid.
 
 Set the Services: Path of the Services resource to something like /drupalusers
 
