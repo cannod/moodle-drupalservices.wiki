@@ -54,3 +54,6 @@ Set the following Filters
 * User: Active (Yes)
 * User: The user ID (exposed). This is "The raw numeric user ID".
 Edit the User: The user ID filter and check to Expose this filter to visitors, to allow them to change it.
+
+Set the Services: Path of the Services resource to something like /drupalusers
+
