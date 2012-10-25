@@ -52,4 +52,5 @@ The 1's in the values is OK. It's a bug in the preview I think. Don't worry it s
 
 Set the following Filters
 * User: Active (Yes)
-* User: The user ID (exposed) 
+* User: The user ID (exposed). This is "The raw numeric user ID".
+Edit the User: The user ID filter and check to Expose this filter to visitors, to allow them to change it.
