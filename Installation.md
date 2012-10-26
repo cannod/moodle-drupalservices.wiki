@@ -15,6 +15,12 @@
 * Enable Services Views module
 * Enable Address field (optional)
 
+## Create remote user
+Create a role called remote-service and give this role permission to View user profiles. 
+
+Create a Drupal user account that will be used by moodle to connect to Drupal and assign this account to the remote-service role.
+In this example we'll create a user with name remote.
+
 ## Create user fields
 Moodle uses the fields firstname, lastname,city, country etc. In Drupal, these are not available out of the box so we need to create these fields. The method I used was to use the module Address field and this will be described below.
 * Add Postal address field at admin/config/people/accounts/fields. When configuring field ensure Name (First name, Last name) is checked in Format handlers.
@@ -25,16 +31,18 @@ Name: Moodle users
 Show Users sorted by Unsorted
 
 Configure the view
-We need to create a view that displays the following custom key values.
+We need to create a view that displays the following fields. The custom key values are in brackets.
 
-* name
-* uid
-* firstname
-* lastname
-* city
-* country
-* email
-* status
+'''
+ User: Name (name)
+User: Uid (uid)
+User: Name and address (firstname)
+User: Name and address (lastname)
+User: Name and address (city)
+User: Name and address (country)
+User: E-mail (email)
+User: Active (status) 
+'''
 
 Click on + Add display and select Services.
 Edit the default User: Name field and set Custom value key to "name" (without quotes). Apply.
