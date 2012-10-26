@@ -3,13 +3,13 @@ The following instructions describe how to setup Drupal so that Moodle can conne
 In this example Drupal is installed at http://localhost and moodle is installed at http://localhost/moodle.
 
 ## Requirements
-
-* Drupal 7.x
-* Views
-* Services
-* Services Views
-* Libraries
-* Address field (optional)
+Versions of each module is listed for reference only as these were the versions when this documentation was created.
+* Drupal 7.16
+* Views 7.x-3.5
+* Services 7.x-3.2
+* Services Views 7.x-1.0-beta2
+* Libraries 7.x-2.0
+* Address field (optional) 7.x-1.0-beta3
 
 ## Procedure
 * Enable Views module and dependencies.
