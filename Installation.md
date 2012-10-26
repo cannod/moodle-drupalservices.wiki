@@ -71,7 +71,7 @@ Set the following Filters
 Edit the User: The user ID filter and check to Expose this filter to visitors, to allow them to change it.
 Also, in MORE, set Filter identifier to uid.
 
-Set the Services: Path of the Services resource to something like /drupalusers
+Set the Services: Path of the Services resource to something like /drupalusers. Set the Access to the view based on role and only select the remote-service role.
 
 ## Add endpoint
 Go to admin/structure/services and add new service.
