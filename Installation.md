@@ -33,7 +33,7 @@ Show Users sorted by Unsorted
 Configure the view
 We need to create a view that displays the following fields. The custom key values are in brackets.
 
-'''
+```
  User: Name (name)
 User: Uid (uid)
 User: Name and address (firstname)
@@ -42,7 +42,7 @@ User: Name and address (city)
 User: Name and address (country)
 User: E-mail (email)
 User: Active (status) 
-'''
+```
 
 Click on + Add display and select Services.
 Edit the default User: Name field and set Custom value key to "name" (without quotes). Apply.
