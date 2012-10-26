@@ -1,3 +1,7 @@
+The following instructions describe how to setup Drupal so that Moodle can connect to it.
+
+In this example Drupal is installed at http://localhost and moodle is installed at http://localhost/moodle.
+
 ## Requirements
 
 * Drupal 7.x
