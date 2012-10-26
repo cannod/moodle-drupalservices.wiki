@@ -96,6 +96,6 @@ This should return only one user. If you have more users, try with another uid.
 
 Get this working before proceeding.
 
-Now login as remote user and try to browse to the /drupalservice/drupalusers. Because we have allowed this user to view profiles, the list of users should be displayed.
+Now login as remote user and try to browse to the /drupalservice/drupalusers. Because this user has the remote-service role, the list of users should be displayed.
 
 
