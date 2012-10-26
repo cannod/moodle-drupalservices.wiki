@@ -34,7 +34,7 @@ Configure the view
 We need to create a view that displays the following fields. The custom key values are in brackets.
 
 ```
- User: Name (name)
+User: Name (name)
 User: Uid (uid)
 User: Name and address (firstname)
 User: Name and address (lastname)
@@ -62,7 +62,7 @@ When completed you should have a preview that looks something like;
      'status' => '1',
   )),
 ```
-The 1's in the values is OK. It's a bug in the preview I think. Don't worry it should work.
+The 1's (uid) in the values is OK. It's a bug in the preview I think. Don't worry it should work.
 
 Set the following Filters
 * User: Active (Yes)
