@@ -7,4 +7,5 @@ Versions are listed for reference only as these were the versions when this docu
 
 * Moodle 2.3.2+
 * moodle-drupalservices auth plugin.
+* Drupal services setup and working. Refer to Installation Drupal side.
 
