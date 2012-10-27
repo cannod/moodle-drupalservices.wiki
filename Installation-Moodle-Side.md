@@ -1,0 +1,10 @@
+The following instructions describe how to setup Moodle so that it can connect to Drupal.
+
+In this example Drupal is installed at http://localhost and moodle is installed at http://localhost/moodle.
+
+## Requirements
+Versions are listed for reference only as these were the versions when this documentation was created.
+
+* Moodle 2.3.2+
+* moodle-drupalservices auth plugin.
+
