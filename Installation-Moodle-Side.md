@@ -9,3 +9,7 @@ Versions are listed for reference only as these were the versions when this docu
 * moodle-drupalservices auth plugin.
 * Drupal services setup and working. Refer to Installation Drupal side.
 
+## Install moodle-drupalservices auth plugin.
+
+Download and extract moodle-drupalservices into the auth/ directory. If necessary, change  
+
