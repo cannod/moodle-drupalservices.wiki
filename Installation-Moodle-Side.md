@@ -84,8 +84,8 @@ Logged out from drupal services
 If OK, set up cron. Below is an example only.
 ```
 * Sample cron entry:
-* # 5 minutes past 4am
-* 5 4 * * * $sudo -u www-data /usr/bin/php /yourpathtomoodle/auth/drupalservices/auth_drupalservices_sync_users.php
+* # 5 minutes past the hour
+* 5 * * * * $sudo -u www-data /usr/bin/php /yourpathtomoodle/auth/drupalservices/auth_drupalservices_sync_users.php
 ```
 ## TESTING
 
