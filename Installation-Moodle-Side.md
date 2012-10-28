@@ -35,7 +35,7 @@ In the plugin settings form, we need to tel Moodle how to connect to Drupal.
 
 For this example, the following values can be used.
 * Drupal Hostname: http://localhost
-* Endpoint: /drupalservices
+* Endpoint: /drupalservice
 * Remote user: remote
 * Remote user password: whatever you set as the remote user password.
 
