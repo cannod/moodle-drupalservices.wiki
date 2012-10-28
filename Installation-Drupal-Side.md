@@ -90,6 +90,10 @@ Click on Edit resources for the newly created service - moodle.
 * Enable user -> login
 * Enable user -> logout
 
+Under the server tab, only enable the following.
+* Response formatters:  json
+* Request parsing:  application/json and application/x-www-form-urlencoded 
+
 ## Test in browser...
 http://localhost/drupalservice/muser
 
