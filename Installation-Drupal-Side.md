@@ -88,18 +88,18 @@ Click on Edit resources for the newly created service - moodle.
 * Enable index for View: Moodle users
 
 ## Test in browser...
-http://localhost/drupalservice/drupalusers
+http://localhost/drupalservice/muser
 
 This should show a list of all users with the fields we setup in the view.
 
 Try adding the filter to filter on uid.
-* http://localhost/drupalservice/drupalusers?uid=1
+* http://localhost/drupalservice/muser?uid=1
 
 This should return only one user. If you have more users, try with another uid.
-* http://localhost/drupalservice/drupalusers?uid=2
+* http://localhost/drupalservice/muser?uid=2
 
 Get this working before proceeding.
 
-Now login as remote user and try to browse to the /drupalservice/drupalusers. Because this user has the remote-service role, the list of users should be displayed.
+Now login as remote user and try to browse to the /drupalservice/muser. Because this user has the remote-service role, the list of users should be displayed.
 
 
