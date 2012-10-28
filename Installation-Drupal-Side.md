@@ -50,7 +50,7 @@ User: Active (status)
 
 Click on + Add display and select Services.
 Edit the default User: Name field and set Custom value key to "name" (without quotes). Apply.
-Add the other fields and set the Custom value key's to those listed above. For the firstname, lastname, city and country fields, you could also use Address Field module. If not using these fields, do not add them (not tested as I use these fields).
+Add the other fields and set the Custom value key's to those listed above. For the firstname, lastname, city and country fields, you could also use Address Field module. All of the fields listed above are required!
 
 When completed you should have a preview that looks something like;
 ```
