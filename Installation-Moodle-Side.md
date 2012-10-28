@@ -22,3 +22,13 @@ lang
 REST-API.php
 README.md
 ```
+In Moodle goto Site administration -> Plugins -> Authentication -> Manage authentication
+
+You should see Drupal Services listed as an available plugin. Click on the Setings for Drupal Services.
+
+## Configure Drupal Services plugin.
+In the plugin settings form, we need to tel Moodle how to connect to Drupal. 
+* Drupal Hostname:
+* Endpoint
+* Remote user
+* Remote user password
