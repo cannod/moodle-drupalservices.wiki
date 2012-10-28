@@ -63,7 +63,7 @@ If you have shell access, go to the command prompt and cd into the drupalservice
 ```
 $sudo -u www-data /usr/bin/php /yourpathtomoodle/auth/drupalservices/auth_drupalservices_sync_users.php
 ```
-Check the output for any errors. Yu should see something like;
+Check the output for any errors. You should see something like;
 ```
 RemoteAPI Object
 (
@@ -85,7 +85,7 @@ If OK, set up cron. Below is an example only.
 ```
 * Sample cron entry:
 * # 5 minutes past 4am
-* 5 4 * * * $sudo -u www-data /usr/bin/php /var/www/moodle/auth/db/cli/sync_users.php
+* 5 4 * * * $sudo -u www-data /usr/bin/php /yourpathtomoodle/auth/drupalservices/auth_drupalservices_sync_users.php
 ```
 ## TESTING
 
