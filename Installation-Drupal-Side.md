@@ -87,6 +87,8 @@ Go to admin/structure/services and add new service.
 Click on Edit resources for the newly created service - moodle.
 * Enable index for View: Moodle users
 * Enable system -> connect
+* Enable user -> login
+* Enable user -> logout
 
 ## Test in browser...
 http://localhost/drupalservice/muser
