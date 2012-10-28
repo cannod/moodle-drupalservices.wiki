@@ -11,5 +11,14 @@ Versions are listed for reference only as these were the versions when this docu
 
 ## Install moodle-drupalservices auth plugin.
 
-Download and extract moodle-drupalservices into the auth/ directory. If necessary, change  
+Download and extract moodle-drupalservices into the auth/ directory. If necessary, change the extracted directory to drupalservices so that the directory structure looks something like;
 
+```
+auth/drupalservices/:
+auth_drupalservices_sync_users.php
+auth.php
+config.html
+lang
+REST-API.php
+README.md
+```
