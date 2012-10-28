@@ -52,12 +52,11 @@ Save changes.
 
 Enable the Drupal services plugin.
 
-**TESTING
+## TESTING
 
 * Logout of moodle
 * Login to drupal, then go to moodle and see if you are logged in automatically.
 * Your account should be created if not already in Moodle.
 * Logout and see if you logged out from drupal as well.
-
 * If all goes well, you can set alternateloginurl under Manage authentication to point to the drupal login page.
 * e.g. http://localhost/user/login. This means that drupal will do all logins.
