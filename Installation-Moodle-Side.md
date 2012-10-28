@@ -28,7 +28,26 @@ You should see Drupal Services listed as an available plugin. Click on the Setin
 
 ## Configure Drupal Services plugin.
 In the plugin settings form, we need to tel Moodle how to connect to Drupal. 
-* Drupal Hostname:
+* Drupal Hostname
 * Endpoint
 * Remote user
 * Remote user password
+
+For this example, the following values can be used.
+* Drupal Hostname: http://localhost
+* Endpoint: /drupalservices
+* Remote user: remote
+* Remote user password: whatever you set as the remote user password.
+
+Lock the following fields.
+* First name
+* Surname
+* Email address	
+* City/town	
+* Country
+* ID number
+IMPORTANT!!!! Lock the ID Number field! This field is being used to store the drupal uid for each user.
+
+Save changes.
+
+Enable the Drupal services plugin.
