@@ -52,6 +52,41 @@ Save changes.
 
 Enable the Drupal services plugin.
 
+## Sync script
+You need to run the sync script periodically so Moodle users get synced with Drupal users. The code has been changed so that new Drupal users will only be created in Moodle by the sync script. This may be changed in the future.
+
+The script needs to be run from the command line and is usually done with cron.
+
+The script can also be used to debug your installation. If the script can connect to Drupal and update the users then all is looking good.
+
+If you have shell access, go to the command prompt and cd into the drupalservices directory and type the following. This assumes you are using sudo. 
+```
+$sudo -u www-data /usr/bin/php /yourpathtomoodle/auth/drupalservices/auth_drupalservices_sync_users.php
+```
+Check the output for any errors. Yu should see something like;
+```
+RemoteAPI Object
+(
+    [gateway] => http://localhost
+    [endpoint] => /drupalservice
+    [status] => 1
+    [session] => SESS49960de5880e8c687434170f6476605b
+    [sessid] => 9fiVVIMrT3WEwbVdPC3R2Ic6IOPxYqlmmY4qwTqSpP8
+)
+User entries to update: 4
+Updated user admin(1)
+Updated user user1(2)
+Updated user user2(3)
+Updated user remote(4)
+Logged out from drupal services
+```
+
+If OK, set up cron. Below is an example only.
+```
+* Sample cron entry:
+* # 5 minutes past 4am
+* 5 4 * * * $sudo -u www-data /usr/bin/php /var/www/moodle/auth/db/cli/sync_users.php
+```
 ## TESTING
 
 * Logout of moodle
