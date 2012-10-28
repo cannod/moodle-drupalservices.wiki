@@ -78,6 +78,8 @@ Also, in MORE, set Filter identifier to uid.
 
 Set the Services: Path of the Services resource to muser. **NOTE: muser is hard coded into the moodle code so USE this path. I'll fix this soon**. Set the Access to the view based on role and only select the remote-service role.
 
+Set the pager to display all items.
+
 ## Add endpoint
 Go to admin/structure/services and add new service.
 * Machine-readable name of the endpoint: moodle
