@@ -85,7 +85,7 @@ Go to admin/structure/services and add new service.
 * Check Session authentication
 
 Click on Edit resources for the newly created service - moodle.
-* Enable index for View: Moodle users
+* Enable index for View: Moodle users (muser)
 * Enable system -> connect
 * Enable user -> login
 * Enable user -> logout
