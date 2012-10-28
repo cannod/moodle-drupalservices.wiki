@@ -10,6 +10,7 @@ Versions of each module is listed for reference only as these were the versions 
 * Services Views 7.x-1.0-beta2
 * Libraries 7.x-2.0
 * Address field (optional) 7.x-1.0-beta3
+* Addressfield Tokens (optional) 7.x-1.3
 
 ## Procedure
 * Enable Views module and dependencies.
