@@ -19,4 +19,5 @@ NOTES
 
 This plugin does not sync users by username but instead by uid (drupal side) and ID number (Moodle side). This allows the username to change on drupal and prevents moodle from creating a new user if the username changes. This does mean that the ID number field must be locked or you could have big problems and possible security issues.
 
-[[Installation Drupal Side]]
+* [[Installation Drupal Side]]
+* [[Installation Moodle Side]]
