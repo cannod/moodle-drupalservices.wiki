@@ -112,4 +112,4 @@ Get this working before proceeding.
 
 Now login as remote user and try to browse to the /drupalservice/muser. Because this user has the remote-service role, the list of users should be displayed.
 
-
+Next to [[Installation Moodle Side]]
