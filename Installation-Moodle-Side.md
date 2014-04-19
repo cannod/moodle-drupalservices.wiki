@@ -5,13 +5,13 @@ In this example Drupal is installed at http://localhost and moodle is installed 
 ## Requirements
 Versions are listed for reference only as these were the versions when this documentation was created.
 
-* Moodle 2.3.2+
+* Moodle 2.4.x+
 * moodle-drupalservices auth plugin.
 * Drupal services setup and working. Refer to Installation Drupal side.
 
 ## Install moodle-drupalservices auth plugin.
 
-Download and extract moodle-drupalservices into the auth/ directory. If necessary, change the extracted directory to drupalservices so that the directory structure looks something like;
+Download and extract moodle-drupalservices into the auth/ directory. Change the extracted directory to drupalservices so that the directory structure looks something like:
 
 ```
 auth/drupalservices/:
@@ -48,16 +48,14 @@ Lock the following fields.
 * ID number
 IMPORTANT!!!! Lock the ID Number field! This field is being used to store the drupal uid for each user.
 
-Save changes.
+Save changes. When you visit the configuration page again, the system will attempt to connect to the Drupal installation in order to verify the configuration settings provided. You will see a series of Success / Fail messages with instructions to follow if you have an invalid setting. Please follow those instructions. If all of the items say success, you can then run the sync script below.
 
 Enable the Drupal services plugin.
 
 ## Sync script
-You need to run the sync script periodically so Moodle users get synced with Drupal users. The code has been changed so that new Drupal users will only be created in Moodle by the sync script. This may be changed in the future.
+You need to run the sync script periodically so Moodle users get synced with Drupal users. This will ensure that new and updated user values in Drupal are properly transferred to Moodle.
 
 The script needs to be run from the command line and is usually done with cron.
-
-The script can also be used to debug your installation. If the script can connect to Drupal and update the users then all is looking good.
 
 If you have shell access, go to the command prompt and cd into the drupalservices directory and type the following. This assumes you are using sudo. 
 ```
