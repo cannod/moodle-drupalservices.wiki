@@ -1,6 +1,6 @@
 These settings are designed to provide a rapid setup with a minimum number of steps to get a completed install. They assume that you have the ability to add and enable modules, and can make basic edits to your configuration files in both Moodle and Drupal.
 
-## Set up
+## Prerequisites
 The first thing you'll need to do is download the proper version of this plugin to the "auth" folder in Moodle. This will provide you with the plugin code you need for Moodle, and the "feature module" code you need for Drupal.
 
 Once you have downloaded the proper version of the module, you'll need to copy the entire "drupal-features" folder to your Drupal installation's modules folder. (this should be sites/all/modules but you may have a different location in mind)
