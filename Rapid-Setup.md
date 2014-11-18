@@ -47,19 +47,20 @@ note that the $cookie_domain variable is now uncommented and contains a dot befo
 
 ### Subdirectory based
 This configuration is for Moodle/Drupal environments that occupy the same domain. You would use this if you have the following domain structure:
+```
 www.example.com  - running Drupal
 www.example.com/moodle - running Moodle
-
+```
 or
-
+```
 www.example.com  - running Moodle
 www.example.com/drupal  - running Drupal
-
+```
 or 
-
+```
 www.example.com/drupal  - running Drupal
 www.example.com/moodle  - running Moodle
-
+```
 
 If Moodle or Drupal lives as a subdirectory of your domain, regardless of name, then you are using a subdirectory based configuration. You'll probably need to make one basic configuration change:
 ```
