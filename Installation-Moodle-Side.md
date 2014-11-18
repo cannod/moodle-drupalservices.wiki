@@ -1,6 +1,6 @@
 The following instructions describe how to setup Moodle so that it can connect to Drupal.
 
-In this example Drupal is installed at http://localhost and moodle is installed at http://localhost/moodle.
+In this example Drupal is installed at http://localhost and Moodle is installed at http://moodle.localhost/.
 
 ## Requirements
 Versions are listed for reference only as these were the versions when this documentation was created.
@@ -15,7 +15,6 @@ Download and extract moodle-drupalservices into the auth/ directory. Change the 
 
 ```
 auth/drupalservices/:
-auth_drupalservices_sync_users.php
 auth.php
 lang
 REST-API.php
