@@ -8,11 +8,13 @@ Depending on how you've chosen to organize your moodle/drupal environment, you'l
 ### Subdomain Configuration
 if you have chosen to set your site up using subdomains, your urls should look something like this:
 moodle.example.com
+
 drupal.example.com
 
 or
 
 training.example.com
+
 www.example.com
 
 The important thing is that each resource (Moodle or Drupal) is accessible directly via a sub domain. If this is the case, you'll need to modify your drupal settings.php file to tell it to share cookies across all subdomains. to do this find the following code block and make the following change:
