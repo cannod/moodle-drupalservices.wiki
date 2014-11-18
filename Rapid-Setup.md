@@ -7,16 +7,15 @@ The first thing you'll need to do is download the 2.x-2.x of this plugin to the 
 Depending on how you've chosen to organize your moodle/drupal environment, you'll need to do some basic modifications to your Drupal site configuration in order for this to work. This is broken down into two options. subdomain based, or subdirectory based. These are described as follows:
 ### Subdomain Configuration
 if you have chosen to set your site up using subdomains, your urls should look something like this:
+```
 moodle.example.com
-
 drupal.example.com
-
+```
 or
-
+```
 training.example.com
-
 www.example.com
-
+```
 The important thing is that each resource (Moodle or Drupal) is accessible directly via a sub domain. If this is the case, you'll need to modify your drupal settings.php file to tell it to share cookies across all subdomains. to do this find the following code block and make the following change:
 ```
 /**
