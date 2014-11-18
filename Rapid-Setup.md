@@ -45,19 +45,19 @@ $cookie_domain = '.example.com';
 note that the $cookie_domain variable is now uncommented and contains a dot before the domain (be sure to use your domain and not "example.com" when you do this).
 
 ### Subdirectory based
-This configuration is for moodle/drupal environments that occupy the same domain. You would use this if you have the following domain structure:
-www.example.com
-www.example.com/moodle
+This configuration is for Moodle/Drupal environments that occupy the same domain. You would use this if you have the following domain structure:
+www.example.com  - running Drupal
+www.example.com/moodle - running Moodle
 
 or
 
-www.example.com
-www.example.com/drupal
+www.example.com  - running Moodle
+www.example.com/drupal  - running Drupal
 
 or 
 
-www.example.com/drupal
-www.example.com/moodle
+www.example.com/drupal  - running Drupal
+www.example.com/moodle  - running Moodle
 
 
 If Moodle or Drupal lives as a subdirectory of your domain, regardless of name, then you are using a subdirectory based configuration. You'll probably need to make one basic configuration change:
@@ -82,8 +82,8 @@ You'll need to do the following steps regardless of the configuration set up abo
 
 To begin, you will need to get a few additional modules. The following list is required at a minimum in order for this to work:
 
-Features http://drupal.org/project/features
-Moodle SSO http://drupal.org/project/moodle_sso
+Features ( http://drupal.org/project/features )
+Moodle SSO ( http://drupal.org/project/moodle_sso )
 
 The only important module to enable in Drupal at this point is "Moodle SSO". 
 
