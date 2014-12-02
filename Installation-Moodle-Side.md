@@ -26,7 +26,7 @@ You should see Drupal Services listed as an available plugin. Click on the Setti
 
 ## Configure Drupal Services plugin.
 The 2.x-2.x version of Drupal Services will automatically try to reach your Drupal site and configure the plugin for it. If the Drupal site can't be automatically detected, you'll be prompted for a single field:
-* Drupal URL
+* Drupal URL (note: if you don't use clean urls, add an index.php?q= to the end of the url)
 * force login  - this has been a common request from the community. Checking this will force all users to be logged in within all of Moodle. It will also make the SSO process smoother since users will not have to click "login" to magically be logged in.
 
 Once this is supplied, you'll be ask to map profile fields in Moodle to their counterparts in Drupal. The important ones are:
