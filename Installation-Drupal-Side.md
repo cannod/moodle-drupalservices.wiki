@@ -5,9 +5,11 @@ In this example Drupal is installed at http://localhost and moodle is installed 
 ## Requirements
 Versions of each module is listed for reference only as these were the versions when this documentation was created.
 * Drupal
+* Chaos tool suite (ctools) 7.x-1.x
 * Moodle SSO 7.x-1.x
 * Features 7.x-2.x
 * Services 7.x-3.x
+* User Revision 7.x-1.x
 * Libraries 7.x-2.x
 
 ## Procedure
