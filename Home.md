@@ -13,7 +13,7 @@ This plugin utilises the drupal services module to provide SSO between Drupal an
 * Checks to see if there is a valid Drupal session cookie.
 * If so, tries to connect to Drupal services and retrieve drupal user info.
 * If drupal user is valid and the user exists in Moodle then the user is logged into Moodle.
-* Apon logout, the user is also logged out from drupal.
+* Upon logout, the user is also logged out from drupal.
 
 ## NOTES
 
